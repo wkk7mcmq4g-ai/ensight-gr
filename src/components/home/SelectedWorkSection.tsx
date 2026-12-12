@@ -8,7 +8,6 @@ import VideoShowcase from './VideoShowcase';
 type Props = {
   /** Case study ids to show. Defaults to the three that lead the list. */
   ids?: string[];
-  eyebrow?: string;
   heading?: string;
   lead?: string;
 };
@@ -21,15 +20,11 @@ const cardTitles: Record<string, string> = {
 
 const SelectedWorkSection = ({
   ids,
-  eyebrow = 'Selected Work',
   heading = 'What this looks like in practice',
   lead = 'Product profitability at Loux, receivables and open-order reporting at FHL, and invoice automation at QSix.',
 }: Props) => (
   <section className="max-w-[1200px] mx-auto px-6 md:px-12 py-14 md:py-16" id="work">
     <AnimatedSection>
-      <div className="text-[11px] font-medium tracking-[3px] uppercase text-primary mb-3">
-        {eyebrow}
-      </div>
       <h2 className="text-[clamp(28px,4vw,40px)] font-semibold tracking-tight leading-[1.15] mb-4">
         {heading}
       </h2>

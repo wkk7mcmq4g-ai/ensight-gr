@@ -13,14 +13,15 @@ const demos = [
 export default function VideoShowcase() {
   const [active, setActive] = useState<number | null>(null);
   return <div className="mt-10">
-    <p className="text-xs font-semibold tracking-[2px] uppercase text-primary mb-4">See the applications in action</p>
+    <h2 className="text-[clamp(24px,3vw,32px)] font-semibold tracking-tight mb-6">See the applications in action</h2>
     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
       {demos.map((demo, index) => <article key={demo.company} className="rounded-2xl border border-border bg-card overflow-hidden shadow-sm">
-        <button type="button" onClick={() => setActive(index)} aria-label={'Watch ' + demo.title + ', ' + demo.duration} className="group relative w-full aspect-[16/10] bg-[hsl(270,30%,8%)] overflow-hidden focus-visible:outline focus-visible:outline-4 focus-visible:outline-primary focus-visible:outline-offset-[-4px]">
+        <button type="button" onClick={() => setActive(index)} className="group relative w-full aspect-[16/10] bg-[hsl(270,30%,8%)] overflow-hidden focus-visible:outline focus-visible:outline-4 focus-visible:outline-primary focus-visible:outline-offset-[-4px]">
           <img src={demo.poster} alt="" width="1080" height="1080" loading="lazy" className="h-full w-full object-contain opacity-85 motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.03]" />
           <span className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
           <span className="absolute inset-0 flex items-center justify-center"><span className="flex h-16 w-16 items-center justify-center rounded-full bg-primary text-white ring-8 ring-white/15 shadow-[0_0_40px_hsl(var(--primary)/0.4)] motion-safe:transition-transform motion-safe:group-hover:scale-110"><Play size={26} fill="currentColor" aria-hidden="true" /></span></span>
           <span className="absolute bottom-4 left-5 text-white text-xs font-medium">Watch demo · {demo.duration}</span>
+          <span className="sr-only">: {demo.title}</span>
         </button>
         <div className="p-6"><img src={demo.logo} alt={demo.company} className="h-10 w-28 object-contain object-left mb-4" loading="lazy" /><h3 className="text-xl font-semibold mb-2">{demo.title}</h3><p className="text-sm text-muted-foreground mb-4">{demo.description}</p><Link to={demo.href} className="inline-flex gap-2 items-center min-h-[44px] text-sm font-semibold text-primary hover:underline">Explore the case study <ArrowRight size={15} /></Link></div>
       </article>)}

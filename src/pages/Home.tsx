@@ -52,9 +52,9 @@ const Home = () => (
     <ParallaxDivider />
     <LogoStripSection />
     <ParallaxDivider />
-    <SelectedWorkSection ids={['costing-bi-platform', 'fhl-entersoft-reporting', 'invoice-extraction']} />
-    <ParallaxDivider />
     <ValuePillarsSection />
+    <ParallaxDivider />
+    <SelectedWorkSection ids={['costing-bi-platform', 'fhl-entersoft-reporting', 'invoice-extraction']} />
     <HowIWorkTeaser />
     <ParallaxDivider />
     <AboutSection />

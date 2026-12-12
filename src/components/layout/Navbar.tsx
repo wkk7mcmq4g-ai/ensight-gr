@@ -56,12 +56,12 @@ const Navbar = () => {
         <button
           className="xl:hidden min-h-11 min-w-11 flex items-center justify-center p-2 text-foreground"
           onClick={() => setMobileOpen((v) => !v)}
-          aria-label="Toggle menu"
           aria-expanded={mobileOpen}
           aria-controls="mobile-navigation"
           onKeyDown={(event) => { if (event.key === "Escape") setMobileOpen(false); }}
         >
           {mobileOpen ? <X size={24} /> : <Menu size={24} />}
+          <span className="sr-only">{mobileOpen ? 'Close menu' : 'Open menu'}</span>
         </button>
       </nav>
 

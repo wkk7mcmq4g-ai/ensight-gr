@@ -14,7 +14,7 @@ const logos = [
 
 const LogoStripSection = () => (
   <section className="max-w-[1200px] mx-auto px-6 md:px-12 py-12">
-    <p className="text-[11px] font-medium tracking-[2px] uppercase text-ordinal-dim text-center mb-8">
+    <p className="text-sm text-ordinal-dim text-center mb-8">
       Experience across consulting and in-house leadership
     </p>
     <div className="flex items-center justify-center gap-10 md:gap-14 flex-wrap">

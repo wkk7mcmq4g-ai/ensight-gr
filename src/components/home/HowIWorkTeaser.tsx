@@ -9,9 +9,6 @@ const HowIWorkTeaser = () => (
         <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-accent-blue rounded-t-2xl" />
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-start">
           <div>
-            <div className="text-[11px] font-medium tracking-[3px] uppercase text-primary mb-3">
-              How I Work
-            </div>
             <h2 className="text-[clamp(22px,3.5vw,34px)] font-semibold tracking-tight leading-[1.15] mb-4">
               I fix the flow before I build on it
             </h2>

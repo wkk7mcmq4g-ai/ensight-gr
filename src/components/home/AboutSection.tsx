@@ -20,9 +20,6 @@ const AboutSection = () => (
 
     <div className="max-w-[1200px] mx-auto px-6 md:px-12 relative">
       <AnimatedSection className="max-w-[800px]">
-        <div className="text-[11px] font-medium tracking-[3px] uppercase text-primary mb-3">
-          About
-        </div>
         <h2 className="text-[clamp(28px,4vw,40px)] font-semibold tracking-tight leading-[1.15] mb-8">
           Who you would be working with
         </h2>
@@ -39,6 +36,13 @@ const AboutSection = () => (
             <p className="text-[15px] text-ordinal-body leading-relaxed mb-5">
               I'm George Kondylis. I started in IT audit at KPMG, then worked in risk at Piraeus Bank and internal audit at Lloyds Banking Group, where a number only counts if you can show where it came from. Since 2009 I have advised Loux, a Greek soft-drinks manufacturer, on costing, pricing and reporting. Since 2018 I have run data and business applications for QSix, an institutional real estate manager in London and Berlin.
             </p>
+            <div className="flex items-center gap-4 border-l-2 border-primary pl-4 mb-5">
+              <span className="text-3xl font-semibold text-primary leading-none">2</span>
+              <p className="text-sm text-muted-foreground leading-relaxed">
+                <span className="block font-semibold text-foreground">Long-term client partnerships</span>
+                Loux since 2009 · QSix since 2018
+              </p>
+            </div>
             <Link
               to="/about"
               className="inline-flex items-center gap-1.5 min-h-[44px] text-sm font-semibold text-primary hover:gap-3 transition-all no-underline"

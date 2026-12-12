@@ -26,15 +26,17 @@ const EngageSection = () => (
   <section className="max-w-[1200px] mx-auto px-6 md:px-12 py-14 md:py-16 relative overflow-hidden" id="start">
     <DecorativeShapes variant="starburst" className="opacity-[0.06]" />
     <AnimatedSection>
-      <div className="text-[11px] font-medium tracking-[3px] uppercase text-primary mb-3">
-        Getting Started
-      </div>
       <h2 className="text-[clamp(28px,4vw,40px)] font-semibold tracking-tight leading-[1.15] mb-4">
         Three ways to start
       </h2>
-      <p className="text-base text-muted-foreground leading-relaxed max-w-[560px] mb-12">
-        Start with a free 30-minute conversation. A review is useful when the scope needs investigation; a small, well-defined task can be scoped directly.
-      </p>
+      <div className="max-w-[560px] mb-12 space-y-3">
+        <p className="text-base text-muted-foreground leading-relaxed">
+          Start with a free 30-minute conversation. A review is useful when the scope needs investigation; a small, well-defined task can be scoped directly.
+        </p>
+        <p className="text-base text-foreground leading-relaxed">
+          Not sure where to start? The two-week review is designed for that.
+        </p>
+      </div>
     </AnimatedSection>
     <StaggerChildren className="grid grid-cols-1 md:grid-cols-3 gap-4">
       {engagements.map((e, i) => (
